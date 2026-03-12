@@ -5,6 +5,7 @@ import './App.css'
 import photoManon from './assets/photo-manon.jpg'
 
 // Import logos entreprises
+import logoVaat from './assets/logos/vaat.png'
 import logoArtapisserie from './assets/logos/artapisserie.png'
 import logoLeroyMerlin from './assets/logos/leroy-merlin.png'
 import logoAdeo from './assets/logos/adeo.png'
@@ -186,8 +187,29 @@ function App() {
           <h2 className="section-title">Parcours professionnel</h2>
           
           <div className="timeline">
-            {/* Artapisserie - Product Owner */}
+            {/* VAAT - Chef de projet informatique */}
             <div className="timeline-item current">
+              <div className="timeline-marker"></div>
+              <div className="timeline-content">
+                <div className="timeline-header">
+                  <img src={logoVaat} alt="VAAT" className="timeline-logo" />
+                  <div className="timeline-info">
+                    <h3>Chef de projet informatique</h3>
+                    <p className="timeline-company">Maison VAAT - Bondues - CDD</p>
+                    <p className="timeline-date">01/2026 - Actuel</p>
+                    <span className="timeline-badge">3 mois</span>
+                  </div>
+                </div>
+                <ul className="timeline-details">
+                  <li><strong>ERP & Transformation Digitale :</strong> Pilotage du déploiement de l'ERP pour les deux entités. Analyse des besoins métiers, rédaction des spécifications et suivi du paramétrage.</li>
+                  <li><strong>E-commerce :</strong> Gestion du projet de création du site.</li>
+                  <li><strong>Change Management & Com interne :</strong> Accompagnement au changement via la création de formations et animation de la communication pour favoriser l'adoption des outils IT.</li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Artapisserie - Product Owner */}
+            <div className="timeline-item">
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
@@ -195,8 +217,8 @@ function App() {
                   <div className="timeline-info">
                     <h3>Product Owner</h3>
                     <p className="timeline-company">Artapisserie - Lezennes - CDD</p>
-                    <p className="timeline-date">09/2025 - Actuel</p>
-                    <span className="timeline-badge">3 mois</span>
+                    <p className="timeline-date">09/2025 - 01/2026</p>
+                    <span className="timeline-badge">5 mois</span>
                   </div>
                 </div>
                 <ul className="timeline-details">
