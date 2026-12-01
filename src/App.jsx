@@ -11,6 +11,7 @@ import logoLeroyMerlin from './assets/logos/leroy-merlin.png'
 import logoAdeo from './assets/logos/adeo.png'
 import logoEasypanel from './assets/logos/easypanel.png'
 import logoIveco from './assets/logos/iveco.png'
+import logoCofidis from './assets/logos/cofidis.jpg'
 
 // Import logos formations
 import logoEpitech from './assets/logos/epitech.png'
@@ -19,6 +20,9 @@ import logoEfficom from './assets/logos/efficom.png'
 
 // Import logo Présidence
 import logoPresidence from './assets/logos/presidence.png'
+
+// Import logo bénévolat
+import logoEllesBougent from './assets/logos/elles-bougent.jpg'
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -92,6 +96,7 @@ function App() {
             <li><a href="#formation" className={activeSection === 'formation' ? 'active' : ''} onClick={(e) => { e.preventDefault(); scrollToSection('formation') }}>Formations</a></li>
             <li><a href="#competences" className={activeSection === 'competences' ? 'active' : ''} onClick={(e) => { e.preventDefault(); scrollToSection('competences') }}>Compétences</a></li>
             <li><a href="#projet" className={activeSection === 'projet' ? 'active' : ''} onClick={(e) => { e.preventDefault(); scrollToSection('projet') }}>Projet</a></li>
+            <li><a href="#benevolat" className={activeSection === 'benevolat' ? 'active' : ''} onClick={(e) => { e.preventDefault(); scrollToSection('benevolat') }}>Bénévolat</a></li>
             <li><a href="#contact" className={activeSection === 'contact' ? 'active' : ''} onClick={(e) => { e.preventDefault(); scrollToSection('contact') }}>Contact</a></li>
             <li>
               <a href="https://www.linkedin.com/in/manon-fournier1/" target="_blank" rel="noopener noreferrer" className="nav-linkedin">
@@ -118,21 +123,24 @@ function App() {
 
             {/* Colonne droite - Contenu */}
             <div className="about-hero-content">
-              <span className="hero-badge">🎯 Recherche alternance en Product Management</span>
+              <span className="hero-badge">💼 Référente applicatif chez Cofidis Group</span>
               <span className="section-label">À PROPOS</span>
               <h1 className="hero-title">
-                Product Owner <span className="highlight">Manager</span>
+                Transformation & pilotage de projets SI <span className="hero-sep">|</span> <span className="highlight">Communication stratégique et conduite du changement</span> <span className="hero-sep">|</span> PSPO I <span className="hero-sep">|</span> MSc Management des SI – Epitech
               </h1>
               
               <div className="about-text">
                 <p className="about-intro">
-                  Passionnée par la création de produits à impact, je combine une expertise solide en <strong>communication stratégique</strong> avec une maîtrise croissante des <strong>méthodologies Agiles</strong> et du <strong>pilotage produit</strong>.
+                  Depuis 10 ans, j'accompagne les organisations dans leurs transformations, d'abord du côté de la stratégie et des équipes, aujourd'hui du côté des systèmes d'information.
                 </p>
                 <p>
-                  Mon parcours de 10 ans en communication interne m'a permis de développer une compréhension fine des organisations, des enjeux de transformation et de l'importance de placer l'utilisateur au centre des décisions. Cette expérience est un atout majeur pour le métier de Product Owner.
+                  Chez ADEO / Leroy Merlin, j'ai piloté la communication de grands projets de transformation (déploiement ERP Oracle, transformation de la direction financière) et conseillé managers et Comex. J'en ai tiré une conviction : <strong>un projet réussit quand les gens se l'approprient, pas seulement quand l'outil est livré.</strong>
                 </p>
                 <p>
-                  Aujourd'hui, je mets ces compétences au service de projets digitaux ambitieux, en facilitant les échanges entre équipes métiers et techniques, et en garantissant la livraison de solutions qui répondent aux vrais besoins.
+                  J'ai donc rejoint la tech pour agir à la source : Product Owner, cheffe de projet ERP, et aujourd'hui référente applicative chez Cofidis Group, où je pilote l'évolution d'applications web pour les entités du groupe en Europe.
+                </p>
+                <p>
+                  Ce qui me distingue : je relie la vision stratégique, les contraintes techniques et la réalité du terrain, pour que chaque transformation soit adoptée.
                 </p>
               </div>
 
@@ -187,8 +195,31 @@ function App() {
           <h2 className="section-title">Parcours professionnel</h2>
           
           <div className="timeline">
-            {/* VAAT - Chef de projet informatique */}
+            {/* Cofidis Group - Référente applicatif */}
             <div className="timeline-item current">
+              <div className="timeline-marker"></div>
+              <div className="timeline-content">
+                <div className="timeline-header">
+                  <img src={logoCofidis} alt="Cofidis Group" className="timeline-logo" />
+                  <div className="timeline-info">
+                    <h3>Référente applicatif</h3>
+                    <p className="timeline-company">Cofidis Group - Villeneuve-d'Ascq</p>
+                    <p className="timeline-date">09/2026 - Actuel</p>
+                    <span className="timeline-badge">4 mois</span>
+                  </div>
+                </div>
+                <ul className="timeline-details">
+                  <li><strong>Gestion de portefeuille applicatif :</strong> Pilotage d'un portefeuille d'évolutions sur des applicatifs majeurs et multi-entités, en interface entre les métiers et la MOE.</li>
+                  <li><strong>Analyse & cadrage des besoins :</strong> Recueil et qualification des demandes, rédaction des expressions de besoins et échanges avec la MOE pour lancer les évolutions.</li>
+                  <li><strong>Gouvernance & priorisation :</strong> Planification des releases, priorisation des demandes avec les entités (réglementaire, projets stratégiques…) et arbitrage des urgences.</li>
+                  <li><strong>Pilotage & qualité :</strong> Validation des spécifications fonctionnelles, suivi des recettes et tests de non-régression, alerte en cas de dérive et suivi des mises en production.</li>
+                  <li><strong>Communication :</strong> Communication opérationnelle avec les interlocuteurs directs et stratégique auprès des décideurs des entités (roadmap, macro-planning, valorisation).</li>
+                </ul>
+              </div>
+            </div>
+
+            {/* VAAT - Chef de projet informatique */}
+            <div className="timeline-item">
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
@@ -196,8 +227,8 @@ function App() {
                   <div className="timeline-info">
                     <h3>Chef de projet informatique</h3>
                     <p className="timeline-company">Maison VAAT - Bondues - CDD</p>
-                    <p className="timeline-date">01/2026 - Actuel</p>
-                    <span className="timeline-badge">3 mois</span>
+                    <p className="timeline-date">01/2026 - 09/2026</p>
+                    <span className="timeline-badge">9 mois</span>
                   </div>
                 </div>
                 <ul className="timeline-details">
@@ -557,7 +588,6 @@ function App() {
 <span class="skill-tag">Discovery produit (entretiens utilisateurs, problématisation)</span>
 <span class="skill-tag">Priorisation & analyse fonctionnelle (user stories, ateliers, refinement)</span>
 <span class="skill-tag">Pilotage produit (roadmap, OKR, KPI, vision produit)</span>
-<span class="skill-tag">Écriture de critères d’acceptation (BDD / Gherkin)</span>
 <span class="skill-tag">Design thinking & ateliers de co-conception</span>
 <span class="skill-tag">Cartographie utilisateur (user journey..)</span>
 <span class="skill-tag">Stratégie de communication interne / externe</span>
@@ -655,122 +685,74 @@ function App() {
         <div className="section-container">
           <span className="section-label">PROJET PHARE</span>
           <h2 className="section-title">HEXAVAX</h2>
-          
-          <div className="projet-content">
-            <div className="projet-header">
-              <img src={logoPresidence} alt="Présidence de la République" className="projet-logo" />
-              <div className="projet-intro">
-                <h3>Partenariat Présidence de la République</h3>
-                <p className="projet-tagline">Plateforme d'optimisation des campagnes vaccinales développée en collaboration avec le Palais de l'Alma</p>
-              </div>
-            </div>
 
-            {/* Classement */}
-            <div className="projet-ranking">
-              <div className="ranking-card">
-                <span className="ranking-icon">🏆</span>
-                <div className="ranking-info">
-                  <span className="ranking-position">2ème place</span>
-                  <span className="ranking-label">sur le podium</span>
-                </div>
-              </div>
-              <div className="ranking-card">
-                <span className="ranking-icon">🎯</span>
-                <div className="ranking-info">
-                  <span className="ranking-position">Top 10</span>
-                  <span className="ranking-label">sur 850 élèves</span>
-                </div>
-              </div>
-            </div>
-
+          <div className="projet-card">
             <div className="projet-video">
-              <iframe 
-                width="100%" 
-                height="450" 
-                src="https://www.youtube.com/embed/Sn1Yg1jge-U" 
-                title="HEXAVAX Demo" 
-                frameBorder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              <iframe
+                src="https://www.youtube.com/embed/Sn1Yg1jge-U"
+                title="HEXAVAX Demo"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               ></iframe>
             </div>
 
-            <div className="projet-details">
-              <div className="projet-pillars">
-                <h4>Les 5 piliers</h4>
-                <div className="pillars-grid">
-                  <div className="pillar">
-                    <span className="pillar-icon">🔮</span>
-                    <span>Anticipation</span>
-                  </div>
-                  <div className="pillar">
-                    <span className="pillar-icon">🎯</span>
-                    <span>Priorisation</span>
-                  </div>
-                  <div className="pillar">
-                    <span className="pillar-icon">🤝</span>
-                    <span>Aide</span>
-                  </div>
-                  <div className="pillar">
-                    <span className="pillar-icon">🔍</span>
-                    <span>Identification</span>
-                  </div>
-                  <div className="pillar">
-                    <span className="pillar-icon">📋</span>
-                    <span>Duplication</span>
-                  </div>
+            <div className="projet-body">
+              <div className="projet-header">
+                <img src={logoPresidence} alt="Présidence de la République" className="projet-logo" />
+                <div>
+                  <h3>Partenariat Présidence de la République</h3>
+                  <p className="projet-tagline">Plateforme d'optimisation des campagnes vaccinales, développée avec le Palais de l'Alma, à destination de l'État et des pharmaciens.</p>
                 </div>
               </div>
 
-              <div className="projet-users">
-                <h4>Cibles</h4>
-                <div className="users-grid">
-                  <div className="user-type">
-                    <span className="user-icon">🏛️</span>
-                    <span>État français</span>
-                  </div>
-                  <div className="user-type">
-                    <span className="user-icon">💊</span>
-                    <span>Pharmaciens</span>
-                  </div>
-                </div>
+              <div className="projet-stats">
+                <span>🏆 <strong>2ème place</strong> du podium</span>
+                <span>🎯 <strong>Top 10</strong> sur 850 élèves</span>
+                <span>⚡ <strong>4 à 6 semaines</strong> de réactivité gagnées</span>
               </div>
 
-              <div className="projet-features">
-                <h4>Fonctionnalités clés</h4>
-                <div className="features-list">
-                  <div className="feature">
-                    <span className="feature-number">01</span>
-                    <div>
-                      <h5>Vision synthétique</h5>
-                      <p>5 campagnes vaccinales : tendances passées, urgences médicales et couverture sanitaire</p>
-                    </div>
-                  </div>
-                  <div className="feature">
-                    <span className="feature-number">02</span>
-                    <div>
-                      <h5>Prédictions XGBoost</h5>
-                      <p>Modélisation prédictive optimisée pour les données saisonnières</p>
-                    </div>
-                  </div>
-                  <div className="feature">
-                    <span className="feature-number">03</span>
-                    <div>
-                      <h5>Carte interactive</h5>
-                      <p>4 vues (nationale, régionale, départementale, DOM-TOM), 6 calques d'analyse, slider temporel et export CSV</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <ul className="projet-features">
+                <li><strong>Vision synthétique</strong> de 5 campagnes vaccinales (tendances, urgences, couverture)</li>
+                <li><strong>Prédictions XGBoost</strong> optimisées pour les données saisonnières</li>
+                <li><strong>Carte interactive</strong> multi-échelles avec calques d'analyse, slider temporel et export CSV</li>
+              </ul>
 
-              <div className="projet-impact">
-                <div className="impact-card">
-                  <span className="impact-icon">⚡</span>
-                  <div>
-                    <h5>Impact</h5>
-                    <p>Gain de <strong>4 à 6 semaines</strong> de réactivité pour les autorités sanitaires</p>
-                  </div>
-                </div>
+              <div className="projet-tags">
+                <span>Anticipation</span>
+                <span>Priorisation</span>
+                <span>Aide</span>
+                <span>Identification</span>
+                <span>Duplication</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Bénévolat */}
+      <section id="benevolat" className={`benevolat ${isVisible.benevolat ? 'visible' : ''}`}>
+        <div className="section-container">
+          <span className="section-label">ENGAGEMENT</span>
+          <h2 className="section-title">Bénévolat</h2>
+
+          <div className="benevolat-card">
+            <img src={logoEllesBougent} alt="Elles bougent" className="benevolat-logo" />
+            <div className="benevolat-body">
+              <h3>Elles bougent</h3>
+              <p className="benevolat-mission">
+                Je m'engage auprès d'<strong>Elles bougent</strong> pour faire découvrir aux jeunes filles les métiers de la tech et de l'ingénierie, et casser les stéréotypes qui les en éloignent.
+              </p>
+              <p>
+                En France, les femmes ne représentent que <strong>24% des ingénieurs</strong>. Face à ce constat, Elles bougent agit pour déconstruire les stéréotypes de genre dès le plus jeune âge et promouvoir les métiers scientifiques et techniques auprès des filles.
+              </p>
+              <p>
+                Grâce à un réseau unique de marraines, de partenaires et d'établissements scolaires, l'association sensibilise et inspire les filles à oser ces carrières d'avenir.
+              </p>
+              <div className="projet-tags">
+                <span>Mixité</span>
+                <span>Tech & ingénierie</span>
+                <span>Égalité des chances</span>
               </div>
             </div>
           </div>
@@ -782,7 +764,7 @@ function App() {
         <div className="section-container">
           <span className="section-label">CONTACT</span>
           <h2 className="section-title">Échangeons !</h2>
-          <p className="contact-intro">Vous avez un projet, une opportunité d'alternance ou simplement envie d'échanger ? N'hésitez pas à me contacter.</p>
+          <p className="contact-intro">Vous avez un projet, une opportunité ou simplement envie d'échanger ? N'hésitez pas à me contacter.</p>
           
           <div className="contact-grid">
             <a href="mailto:manon.fournier59@gmail.com" className="contact-card">
@@ -844,7 +826,7 @@ function App() {
       {/* Footer */}
       <footer className="footer">
         <div className="footer-container">
-          <p>© 2025 Manon Fournier • Fait avec 💚 et beaucoup de café</p>
+          <p>© 2026 Manon Fournier • Fait avec 🖤 et beaucoup de café</p>
         </div>
       </footer>
     </div>
