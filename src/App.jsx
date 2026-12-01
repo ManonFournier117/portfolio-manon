@@ -161,30 +161,6 @@ function App() {
               </div>
             </div>
           </div>
-
-          {/* Highlights */}
-          <div className="about-highlights">
-            <div className="highlight-card">
-              <span className="highlight-icon">🎯</span>
-              <h3>Product Owner</h3>
-              <p>Gestion de backlog, priorisation, user stories, sprints</p>
-            </div>
-            <div className="highlight-card">
-              <span className="highlight-icon">🔄</span>
-              <h3>Méthodologies Agiles</h3>
-              <p>Scrum, Kanban, rituels Agile, facilitation</p>
-            </div>
-            <div className="highlight-card">
-              <span className="highlight-icon">💬</span>
-              <h3>Communication</h3>
-              <p>10 ans d'expertise en communication interne et conduite du changement</p>
-            </div>
-            <div className="highlight-card">
-              <span className="highlight-icon">🛠️</span>
-              <h3>Outils</h3>
-              <p>Office, Google, Jira, Asana, Trello, Notion, Miro, Git, Gitlab, Github, IA, Adobe, Canva, Affinity, Gsite, Wordpress, HTML, CSS (...)</p>
-            </div>
-          </div>
         </div>
       </section>
 

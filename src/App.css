@@ -296,7 +296,6 @@ section.visible {
   grid-template-columns: 380px 1fr;
   gap: var(--spacing-2xl);
   align-items: start;
-  margin-bottom: var(--spacing-2xl);
 }
 
 .about-hero-image {
