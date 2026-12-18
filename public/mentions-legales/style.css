@@ -1,0 +1,81 @@
+/* Couleurs reprises de src/App.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: #ffffff;
+  color: #404040;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+header {
+  background: #1c1c1e;
+}
+
+header a {
+  display: flex;
+  align-items: center;
+  max-width: 800px;
+  height: 70px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+h1 {
+  margin-bottom: 2.5rem;
+  color: #171717;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.2;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+h2 {
+  margin-bottom: 0.5rem;
+  color: #171717;
+  font-size: 1.25rem;
+}
+
+p + p {
+  margin-top: 0.75rem;
+}
+
+main a {
+  color: #1c1c1e;
+}
+
+.retour {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.875rem 1.75rem;
+  border-radius: 9999px;
+  background: #1c1c1e;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.retour:hover {
+  background: #3a3a3d;
+}
+
+a:focus-visible {
+  outline: 2px solid #c9a27e;
+  outline-offset: 4px;
+}
