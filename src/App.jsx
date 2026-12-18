@@ -1,6 +1,7 @@
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useSyncExternalStore } from 'react'
 import './App.css'
 import { recommandations } from './recommandations'
+import { abonner, accepter, arreter, choixActuel, choixServeur, demarrer, redemander, refuser } from './statistiques'
 
 // Import photo
 import photoManon from './assets/photo-manon.webp'
@@ -125,6 +126,29 @@ function VideoHexavax() {
       </span>
       <span className="video-mention">En lançant la vidéo, vous acceptez que YouTube dépose des cookies.</span>
     </button>
+  )
+}
+
+function BandeauCookies() {
+  const choix = useSyncExternalStore(abonner, choixActuel, choixServeur)
+
+  useEffect(() => {
+    if (choix === 'accepte') demarrer()
+    else if (choix !== 'inconnu') arreter() // refus, retrait ou accord expiré
+  }, [choix])
+
+  if (choix !== 'aucun') return null
+
+  return (
+    <div className="bandeau-cookies" role="region" aria-label="Gestion des cookies">
+      <p>
+        Avec votre accord, ce site utilise Google Analytics pour mesurer sa fréquentation. Vous pouvez changer d'avis à tout moment en bas de page. <a href="/mentions-legales">En savoir plus</a>
+      </p>
+      <div className="bandeau-boutons">
+        <button type="button" className="btn btn-secondary" onClick={refuser}>Refuser</button>
+        <button type="button" className="btn btn-secondary" onClick={accepter}>Accepter</button>
+      </div>
+    </div>
   )
 }
 
@@ -912,9 +936,11 @@ function App() {
       <footer className="footer">
         <div className="footer-container">
           <p>© 2026 Manon Fournier • Fait avec 🖤 et beaucoup de café</p>
-          <p><a href="/mentions-legales">Mentions légales</a></p>
+          <p><a href="/mentions-legales">Mentions légales</a> • <button type="button" className="lien-cookies" onClick={redemander}>Gérer les cookies</button></p>
         </div>
       </footer>
+
+      <BandeauCookies />
     </div>
   )
 }
