@@ -98,6 +98,7 @@ function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [activeSection, setActiveSection] = useState('about')
   const [isVisible, setIsVisible] = useState({})
+  const [emailCopie, setEmailCopie] = useState(false)
 
   // Scroll animation observer
   useEffect(() => {
@@ -138,6 +139,18 @@ function App() {
     window.addEventListener('scroll', handleScroll)
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
+
+  // Le lien mailto ne fait rien sans logiciel de messagerie configuré :
+  // on copie aussi l'adresse pour que le bouton soit toujours utile.
+  const copierEmail = async () => {
+    try {
+      await navigator.clipboard.writeText('manon.fournier59@gmail.com')
+      setEmailCopie(true)
+      setTimeout(() => setEmailCopie(false), 4000)
+    } catch {
+      // Copie refusée par le navigateur : le lien mailto reste actif
+    }
+  }
 
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId)
@@ -843,12 +856,12 @@ function App() {
           </div>
 
           <div className="contact-cta">
-            <a href="mailto:manon.fournier59@gmail.com" className="btn btn-primary btn-large">
+            <a href="mailto:manon.fournier59@gmail.com" className="btn btn-primary btn-large" onClick={copierEmail}>
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <line x1="22" y1="2" x2="11" y2="13"/>
                 <polygon points="22 2 15 22 11 13 2 9 22 2"/>
               </svg>
-              Envoyer un message
+              <span aria-live="polite">{emailCopie ? 'Adresse e-mail copiée !' : 'Envoyer un message'}</span>
             </a>
             <a href="/CV-Manon-Fournier.pdf" download className="btn btn-secondary btn-large">Télécharger mon CV</a>
           </div>
