@@ -1434,7 +1434,19 @@ section.visible {
 
 .contact-cta {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
+  gap: var(--spacing-sm);
+}
+
+.contact-cta .btn-secondary {
+  color: var(--color-white);
+  border-color: var(--color-white);
+}
+
+.contact-cta .btn-secondary:hover {
+  background: var(--color-white);
+  color: var(--color-primary);
 }
 
 .contact-cta .btn-primary {

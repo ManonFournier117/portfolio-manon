@@ -219,6 +219,7 @@ function App() {
               <div className="hero-cta">
                 <a href="#contact" className="btn btn-primary" onClick={(e) => { e.preventDefault(); scrollToSection('contact') }}>Me contacter</a>
                 <a href="#experiences" className="btn btn-secondary" onClick={(e) => { e.preventDefault(); scrollToSection('experiences') }}>Voir mon parcours</a>
+                <a href="/CV-Manon-Fournier.pdf" download className="btn btn-secondary">Télécharger mon CV</a>
               </div>
             </div>
           </div>
@@ -849,6 +850,7 @@ function App() {
               </svg>
               Envoyer un message
             </a>
+            <a href="/CV-Manon-Fournier.pdf" download className="btn btn-secondary btn-large">Télécharger mon CV</a>
           </div>
         </div>
       </section>
