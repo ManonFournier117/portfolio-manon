@@ -223,6 +223,9 @@ function App() {
                 <p className="about-intro">
                   Dix ans d'expérience au cœur des transformations d'entreprise : d'abord en communication et conduite du changement chez ADEO et Leroy Merlin, aujourd'hui en pilotage de systèmes d'information chez Cofidis Group. Je relie la vision stratégique, les contraintes techniques et la réalité du terrain pour que les outils livrés soient réellement adoptés.
                 </p>
+                <p>
+                  <strong>En bref :</strong> Manon Fournier est référente applicatif chez Cofidis Group, près de Lille. Elle a dix ans d'expérience en transformation : communication et conduite du changement chez Adeo et Leroy Merlin, puis pilotage de projets SI. Elle a participé au déploiement de deux ERP, Oracle chez Adeo et Odoo chez Maison VAAT &amp; Boulet. Elle est certifiée Professional Scrum Product Owner I (PSPO I).
+                </p>
               </div>
 
               {/* Bloc Epitech */}
