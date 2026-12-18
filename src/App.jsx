@@ -673,20 +673,19 @@ function App() {
                 </svg>
                 Soft Skills
               </h3>
-              <div className="skills-tags">
-                <span className="skill-tag">Collaboration & facilitation d'équipe</span>
-                <span className="skill-tag">Leadership collaboratif</span>
-                <span className="skill-tag">Gestion des parties prenantes</span>
-                <span className="skill-tag">Esprit décisionnel</span>
-                <span className="skill-tag">Vision produit & pensée stratégique</span>
-                <span className="skill-tag">Capacité à gérer l’ambiguïté</span>
-                <span className="skill-tag">Communication claire (écrit/oral)</span>
-                <span className="skill-tag">Adaptabilité & gestion du changement</span>
-                <span className="skill-tag">Résolution de problèmes</span>
-                <span className="skill-tag">Autonomie & curiosité</span>
-                <span className="skill-tag">Organisation & méthode</span>
-                <span className="skill-tag">Écoute active</span>
-                <span className="skill-tag">Attitude positive</span>
+              <div className="tools-categories">
+                <div className="tool-category">
+                  <span className="tool-category-label">Collaboration</span>
+                  <span className="tool-category-items">Facilitation d'équipe, leadership collaboratif, gestion des parties prenantes, communication claire (écrit et oral), écoute active</span>
+                </div>
+                <div className="tool-category">
+                  <span className="tool-category-label">Vision et décision</span>
+                  <span className="tool-category-items">Vision produit, pensée stratégique, esprit décisionnel, résolution de problèmes, capacité à gérer l'ambiguïté</span>
+                </div>
+                <div className="tool-category">
+                  <span className="tool-category-label">Posture</span>
+                  <span className="tool-category-items">Adaptabilité, gestion du changement, autonomie, curiosité, organisation, méthode, attitude positive</span>
+                </div>
               </div>
             </div>
 
@@ -703,15 +702,15 @@ function App() {
               <div className="tools-categories">
                 <div className="tool-category">
                   <span className="tool-category-label">Pilotage SI et produit</span>
-                  <span className="tool-category-items">gestion de projet, recueil et cadrage des besoins, analyse fonctionnelle, analyse de données, user stories, priorisation, backlog, roadmap, OKR, KPI</span>
+                  <span className="tool-category-items">Gestion de projet, recueil et cadrage des besoins, analyse fonctionnelle, analyse de données, user stories, priorisation, backlog, roadmap, OKR, KPI</span>
                 </div>
                 <div className="tool-category">
                   <span className="tool-category-label">Delivery</span>
-                  <span className="tool-category-items">planning de release, recette, mise en production, Scrum, Kanban</span>
+                  <span className="tool-category-items">Planning de release, recette, mise en production, Scrum, Kanban</span>
                 </div>
                 <div className="tool-category">
                   <span className="tool-category-label">Transformation</span>
-                  <span className="tool-category-items">conduite du changement, stratégie de communication, animation d'ateliers, formation des utilisateurs, acculturation à l'IA</span>
+                  <span className="tool-category-items">Conduite du changement, stratégie de communication, animation d'ateliers, formation des utilisateurs, acculturation à l'IA</span>
                 </div>
               </div>
             </div>
@@ -741,7 +740,7 @@ function App() {
                 </div>
                 <div className="tool-category">
                   <span className="tool-category-label">Création et web</span>
-                  <span className="tool-category-items">suite Adobe, Canva, Figma, WordPress, HTML</span>
+                  <span className="tool-category-items">Suite Adobe, Canva, Figma, WordPress, HTML</span>
                 </div>
                 <div className="tool-category">
                   <span className="tool-category-label">IA</span>
