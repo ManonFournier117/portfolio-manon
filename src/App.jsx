@@ -3,27 +3,27 @@ import './App.css'
 import { recommandations } from './recommandations'
 
 // Import photo
-import photoManon from './assets/photo-manon.jpg'
+import photoManon from './assets/photo-manon.webp'
 
 // Import logos entreprises
-import logoVaat from './assets/logos/vaat.png'
-import logoArtapisserie from './assets/logos/artapisserie.png'
-import logoLeroyMerlin from './assets/logos/leroy-merlin.png'
-import logoAdeo from './assets/logos/adeo.png'
-import logoEasypanel from './assets/logos/easypanel.png'
-import logoIveco from './assets/logos/iveco.png'
-import logoCofidis from './assets/logos/cofidis.jpg'
+import logoVaat from './assets/logos/vaat.webp'
+import logoArtapisserie from './assets/logos/artapisserie.webp'
+import logoLeroyMerlin from './assets/logos/leroy-merlin.webp'
+import logoAdeo from './assets/logos/adeo.webp'
+import logoEasypanel from './assets/logos/easypanel.webp'
+import logoIveco from './assets/logos/iveco.webp'
+import logoCofidis from './assets/logos/cofidis.webp'
 
 // Import logos formations
-import logoEpitech from './assets/logos/epitech.png'
-import logoLaCapsule from './assets/logos/la-capsule.png'
-import logoEfficom from './assets/logos/efficom.png'
+import logoEpitech from './assets/logos/epitech.webp'
+import logoLaCapsule from './assets/logos/la-capsule.webp'
+import logoEfficom from './assets/logos/efficom.webp'
 
 // Import logo Présidence
-import logoPresidence from './assets/logos/presidence.png'
+import logoPresidence from './assets/logos/presidence.webp'
 
 // Import logo bénévolat
-import logoEllesBougent from './assets/logos/elles-bougent.jpg'
+import logoEllesBougent from './assets/logos/elles-bougent.webp'
 
 function CarrouselRecommandations() {
   const pisteRef = useRef(null)
@@ -166,13 +166,14 @@ function App() {
   return (
     <div className={`app ${animationsPretes ? 'animations-pretes' : ''}`}>
       {/* Navigation */}
-      <nav className="navbar">
+      <header>
+      <nav className="navbar" aria-label="Navigation principale">
         <div className="nav-container">
           <a href="#about" className="nav-logo" onClick={(e) => { e.preventDefault(); scrollToSection('about') }}>
             Manon Fournier <span className="nav-logo-subtitle">Transformation &amp; pilotage de projets SI</span>
           </a>
           
-          <button className="nav-toggle" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+          <button type="button" className="nav-toggle" aria-label="Menu" aria-expanded={isMenuOpen} onClick={() => setIsMenuOpen(!isMenuOpen)}>
             <span className={`hamburger ${isMenuOpen ? 'active' : ''}`}></span>
           </button>
 
@@ -185,7 +186,7 @@ function App() {
             <li><a href="#benevolat" className={activeSection === 'benevolat' ? 'active' : ''} onClick={(e) => { e.preventDefault(); scrollToSection('benevolat') }}>Bénévolat</a></li>
             <li><a href="#contact" className={activeSection === 'contact' ? 'active' : ''} onClick={(e) => { e.preventDefault(); scrollToSection('contact') }}>Contact</a></li>
             <li>
-              <a href="https://www.linkedin.com/in/manon-fournier1/" target="_blank" rel="noopener noreferrer" className="nav-linkedin">
+              <a href="https://www.linkedin.com/in/manon-fournier1/" target="_blank" rel="noopener noreferrer" className="nav-linkedin" aria-label="Profil LinkedIn de Manon Fournier">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                 </svg>
@@ -194,6 +195,9 @@ function App() {
           </ul>
         </div>
       </nav>
+      </header>
+
+      <main>
 
       {/* À propos - Section principale */}
       <section id="about" className={`about-hero ${isVisible.about ? 'visible' : ''}`}>
@@ -202,7 +206,7 @@ function App() {
             {/* Colonne gauche - Photo */}
             <div className="about-hero-image">
               <div className="about-image-wrapper">
-                <img src={photoManon} alt="Manon Fournier" />
+                <img src={photoManon} alt="Portrait de Manon Fournier" width="800" height="800" fetchPriority="high" />
                 <div className="about-image-decoration"></div>
               </div>
             </div>
@@ -223,7 +227,7 @@ function App() {
 
               {/* Bloc Epitech */}
               <div className="hero-current">
-                <img src={logoEpitech} alt="Epitech" className="hero-school-logo" />
+                <img src={logoEpitech} alt="Logo Epitech" width="240" height="58" className="hero-school-logo" />
                 <div className="hero-current-text">
                   <span className="hero-current-label">MBA en cours</span>
                   <span className="hero-current-title">Strategic Project Management & Entrepreneurship</span>
@@ -254,7 +258,7 @@ function App() {
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
-                  <img src={logoCofidis} alt="Cofidis Group" className="timeline-logo" />
+                  <img src={logoCofidis} alt="Logo Cofidis Group" width="200" height="200" loading="lazy" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Référente applicatif</h3>
                     <p className="timeline-company">Cofidis Group, Villeneuve-d'Ascq</p>
@@ -277,7 +281,7 @@ function App() {
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
-                  <img src={logoVaat} alt="Maison VAAT & Boulet" className="timeline-logo" />
+                  <img src={logoVaat} alt="Logo Maison VAAT & Boulet" width="240" height="88" loading="lazy" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Cheffe de projet informatique</h3>
                     <p className="timeline-company">Maison VAAT &amp; Boulet, Bondues</p>
@@ -299,7 +303,7 @@ function App() {
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
-                  <img src={logoArtapisserie} alt="Artapisserie" className="timeline-logo" />
+                  <img src={logoArtapisserie} alt="Logo Artapisserie" width="237" height="240" loading="lazy" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Product Owner</h3>
                     <p className="timeline-company">Artapisserie, Lezennes</p>
@@ -321,7 +325,7 @@ function App() {
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
-                  <img src={logoLeroyMerlin} alt="Leroy Merlin" className="timeline-logo" />
+                  <img src={logoLeroyMerlin} alt="Logo Leroy Merlin" width="240" height="144" loading="lazy" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Responsable communication</h3>
                     <p className="timeline-company">Leroy Merlin France, Lezennes</p>
@@ -343,7 +347,7 @@ function App() {
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
-                  <img src={logoLeroyMerlin} alt="Leroy Merlin" className="timeline-logo" />
+                  <img src={logoLeroyMerlin} alt="Logo Leroy Merlin" width="240" height="144" loading="lazy" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Chargée de communication interne</h3>
                     <p className="timeline-company">Leroy Merlin France, Lezennes</p>
@@ -365,7 +369,7 @@ function App() {
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
-                  <img src={logoAdeo} alt="Adeo" className="timeline-logo" />
+                  <img src={logoAdeo} alt="Logo Adeo" width="240" height="124" loading="lazy" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Chargée de communication interne</h3>
                     <p className="timeline-company">Adeo, Lezennes</p>
@@ -387,7 +391,7 @@ function App() {
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
-                  <img src={logoEasypanel} alt="EasyPanel" className="timeline-logo" />
+                  <img src={logoEasypanel} alt="Logo EasyPanel" width="240" height="38" loading="lazy" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Chargée de communication 360°</h3>
                     <p className="timeline-company">EasyPanel, Marcq-en-Barœul</p>
@@ -408,7 +412,7 @@ function App() {
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
-                  <img src={logoIveco} alt="Iveco" className="timeline-logo" />
+                  <img src={logoIveco} alt="Logo Iveco" width="240" height="39" loading="lazy" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Assistante communication et marketing</h3>
                     <p className="timeline-company">Iveco, Lesquin</p>
@@ -437,7 +441,7 @@ function App() {
             {/* Epitech */}
             <div className="formation-card featured">
               <div className="formation-card-header">
-                <img src={logoEpitech} alt="Epitech" className="formation-logo" />
+                <img src={logoEpitech} alt="Logo Epitech" width="240" height="58" loading="lazy" className="formation-logo" />
                 <span className="formation-badge">En cours</span>
               </div>
               <h3>Master of Science</h3>
@@ -450,7 +454,7 @@ function App() {
             {/* La Capsule */}
             <div className="formation-card">
               <div className="formation-card-header">
-                <img src={logoLaCapsule} alt="La Capsule" className="formation-logo" />
+                <img src={logoLaCapsule} alt="Logo La Capsule" width="240" height="237" loading="lazy" className="formation-logo" />
               </div>
               <h3>Cloud &amp; DevOps Engineer</h3>
               <h4>400 heures, formation intensive</h4>
@@ -462,7 +466,7 @@ function App() {
             {/* EFFICOM Master */}
             <div className="formation-card">
               <div className="formation-card-header">
-                <img src={logoEfficom} alt="Efficom" className="formation-logo" />
+                <img src={logoEfficom} alt="Logo Efficom" width="240" height="69" loading="lazy" className="formation-logo" />
               </div>
               <h3>Master Marketing et communication</h3>
               <h4>RNCP niveau 7</h4>
@@ -474,7 +478,7 @@ function App() {
             {/* EFFICOM Bachelor */}
             <div className="formation-card">
               <div className="formation-card-header">
-                <img src={logoEfficom} alt="EFFICOM" className="formation-logo" />
+                <img src={logoEfficom} alt="Logo Efficom" width="240" height="69" loading="lazy" className="formation-logo" />
               </div>
               <h3>Bachelor</h3>
               <h4>RNCP 6 - Communication Marketing</h4>
@@ -486,7 +490,7 @@ function App() {
             {/* EFFICOM BTS */}
             <div className="formation-card">
               <div className="formation-card-header">
-                <img src={logoEfficom} alt="EFFICOM" className="formation-logo" />
+                <img src={logoEfficom} alt="Logo Efficom" width="240" height="69" loading="lazy" className="formation-logo" />
               </div>
               <h3>BTS</h3>
               <h4>Négociation relation client</h4>
@@ -737,6 +741,7 @@ function App() {
               <iframe
                 src="https://www.youtube.com/embed/Sn1Yg1jge-U"
                 title="HEXAVAX Demo"
+                loading="lazy"
                 frameBorder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
@@ -745,7 +750,7 @@ function App() {
 
             <div className="projet-body">
               <div className="projet-header">
-                <img src={logoPresidence} alt="Présidence de la République" className="projet-logo" />
+                <img src={logoPresidence} alt="Logo Présidence de la République" width="240" height="240" loading="lazy" className="projet-logo" />
                 <div>
                   <h3>2e de France sur 850 au concours</h3>
                   <p className="projet-tagline">Plateforme de prédiction des besoins vaccinaux, dossier réalisé pour la Présidence de la République</p>
@@ -781,7 +786,7 @@ function App() {
           <h2 className="section-title">Bénévolat</h2>
 
           <div className="benevolat-card">
-            <img src={logoEllesBougent} alt="Elles bougent" className="benevolat-logo" />
+            <img src={logoEllesBougent} alt="Logo Elles bougent" width="350" height="200" loading="lazy" className="benevolat-logo" />
             <div className="benevolat-body">
               <h3>Marraine, association Elles bougent</h3>
               <p className="benevolat-mission">
@@ -870,6 +875,8 @@ function App() {
           </div>
         </div>
       </section>
+
+      </main>
 
       {/* Footer */}
       <footer className="footer">
