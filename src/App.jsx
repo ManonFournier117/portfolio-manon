@@ -83,7 +83,7 @@ function App() {
       <nav className="navbar">
         <div className="nav-container">
           <a href="#about" className="nav-logo" onClick={(e) => { e.preventDefault(); scrollToSection('about') }}>
-            Manon Fournier <span className="nav-logo-subtitle">Product Management</span>
+            Manon Fournier <span className="nav-logo-subtitle">Transformation &amp; pilotage de projets SI</span>
           </a>
           
           <button className="nav-toggle" onClick={() => setIsMenuOpen(!isMenuOpen)}>
@@ -126,21 +126,12 @@ function App() {
               <span className="hero-badge">💼 Référente applicatif chez Cofidis Group</span>
               <span className="section-label">À PROPOS</span>
               <h1 className="hero-title">
-                Transformation & pilotage de projets SI <span className="hero-sep">|</span> <span className="highlight">Communication stratégique et conduite du changement</span> <span className="hero-sep">|</span> PSPO I <span className="hero-sep">|</span> MSc Management des SI – Epitech
+                Transformation &amp; pilotage de projets SI <span className="hero-sep">|</span> <span className="highlight">Communication stratégique et conduite du changement</span>
               </h1>
               
               <div className="about-text">
                 <p className="about-intro">
-                  Depuis 10 ans, j'accompagne les organisations dans leurs transformations, d'abord du côté de la stratégie et des équipes, aujourd'hui du côté des systèmes d'information.
-                </p>
-                <p>
-                  Chez ADEO / Leroy Merlin, j'ai piloté la communication de grands projets de transformation (déploiement ERP Oracle, transformation de la direction financière) et conseillé managers et Comex. J'en ai tiré une conviction : <strong>un projet réussit quand les gens se l'approprient, pas seulement quand l'outil est livré.</strong>
-                </p>
-                <p>
-                  J'ai donc rejoint la tech pour agir à la source : Product Owner, cheffe de projet ERP, et aujourd'hui référente applicative chez Cofidis Group, où je pilote l'évolution d'applications web pour les entités du groupe en Europe.
-                </p>
-                <p>
-                  Ce qui me distingue : je relie la vision stratégique, les contraintes techniques et la réalité du terrain, pour que chaque transformation soit adoptée.
+                  Dix ans d'expérience au cœur des transformations d'entreprise : d'abord en communication et conduite du changement chez ADEO et Leroy Merlin, aujourd'hui en pilotage de systèmes d'information chez Cofidis Group. Je relie la vision stratégique, les contraintes techniques et la réalité du terrain pour que les outils livrés soient réellement adoptés.
                 </p>
               </div>
 
@@ -179,38 +170,39 @@ function App() {
                   <img src={logoCofidis} alt="Cofidis Group" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Référente applicatif</h3>
-                    <p className="timeline-company">Cofidis Group - Villeneuve-d'Ascq</p>
-                    <p className="timeline-date">09/2026 - Actuel</p>
+                    <p className="timeline-company">Cofidis Group, Villeneuve-d'Ascq</p>
+                    <p className="timeline-date">09/2026 – actuel</p>
                     <span className="timeline-badge">4 mois</span>
                   </div>
                 </div>
                 <ul className="timeline-details">
-                  <li><strong>Gestion de portefeuille applicatif :</strong> Pilotage d'un portefeuille d'évolutions sur des applicatifs majeurs et multi-entités, en interface entre les métiers et la MOE.</li>
-                  <li><strong>Analyse & cadrage des besoins :</strong> Recueil et qualification des demandes, rédaction des expressions de besoins et échanges avec la MOE pour lancer les évolutions.</li>
-                  <li><strong>Gouvernance & priorisation :</strong> Planification des releases, priorisation des demandes avec les entités (réglementaire, projets stratégiques…) et arbitrage des urgences.</li>
-                  <li><strong>Pilotage & qualité :</strong> Validation des spécifications fonctionnelles, suivi des recettes et tests de non-régression, alerte en cas de dérive et suivi des mises en production.</li>
-                  <li><strong>Communication :</strong> Communication opérationnelle avec les interlocuteurs directs et stratégique auprès des décideurs des entités (roadmap, macro-planning, valorisation).</li>
+                  <li><strong>Gestion de portefeuille applicatif :</strong> pilotage des évolutions d'applicatifs majeurs et multi-entités, à l'interface entre MOA et MOE</li>
+                  <li><strong>Analyse et cadrage des besoins :</strong> recueil et qualification des demandes de la MOA, rédaction des expressions de besoins, cadrage avec les équipes techniques jusqu'au lancement des évolutions</li>
+                  <li><strong>Gouvernance et priorisation :</strong> planification des releases, priorisation avec la MOA (réglementaire, projets stratégiques), arbitrage des urgences</li>
+                  <li><strong>Pilotage et qualité :</strong> validation des spécifications fonctionnelles, suivi des recettes, des tests de non-régression et des mises en production, alerte en cas de dérive</li>
+                  <li><strong>Communication :</strong> opérationnelle avec les interlocuteurs directs, stratégique auprès des décideurs (roadmap, macro-planning, valorisation)</li>
                 </ul>
               </div>
             </div>
 
-            {/* VAAT - Chef de projet informatique */}
+            {/* VAAT - Cheffe de projet informatique */}
             <div className="timeline-item">
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
-                  <img src={logoVaat} alt="VAAT" className="timeline-logo" />
+                  <img src={logoVaat} alt="Maison VAAT & Boulet" className="timeline-logo" />
                   <div className="timeline-info">
-                    <h3>Chef de projet informatique</h3>
-                    <p className="timeline-company">Maison VAAT - Bondues - CDD</p>
-                    <p className="timeline-date">01/2026 - 09/2026</p>
+                    <h3>Cheffe de projet informatique</h3>
+                    <p className="timeline-company">Maison VAAT &amp; Boulet, Bondues</p>
+                    <p className="timeline-date">01/2026 – 09/2026</p>
                     <span className="timeline-badge">9 mois</span>
                   </div>
                 </div>
                 <ul className="timeline-details">
-                  <li><strong>ERP & Transformation Digitale :</strong> Pilotage du déploiement de l'ERP pour les deux entités. Analyse des besoins métiers, rédaction des spécifications et suivi du paramétrage.</li>
-                  <li><strong>E-commerce :</strong> Gestion du projet de création du site.</li>
-                  <li><strong>Change Management & Com interne :</strong> Accompagnement au changement via la création de formations et animation de la communication pour favoriser l'adoption des outils IT.</li>
+                  <li><strong>ERP et transformation digitale :</strong> pilotage du déploiement de l'ERP Odoo pour les deux entités, analyse des besoins métiers, spécifications, suivi du paramétrage</li>
+                  <li><strong>E-commerce :</strong> gestion du projet de création du site</li>
+                  <li><strong>Change management et communication interne :</strong> création de formations et animation de la communication pour favoriser l'adoption des outils IT</li>
+                  <li><strong>Stratégie IA :</strong> plan de déploiement de l'IA présenté à la direction</li>
                 </ul>
               </div>
             </div>
@@ -223,16 +215,16 @@ function App() {
                   <img src={logoArtapisserie} alt="Artapisserie" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Product Owner</h3>
-                    <p className="timeline-company">Artapisserie - Lezennes - CDD</p>
-                    <p className="timeline-date">09/2025 - 01/2026</p>
+                    <p className="timeline-company">Artapisserie, Lezennes</p>
+                    <p className="timeline-date">09/2025 – 01/2026</p>
                     <span className="timeline-badge">5 mois</span>
                   </div>
                 </div>
                 <ul className="timeline-details">
-                  <li><strong>Stratégie Produit & Performance :</strong> Construction et pilotage de la roadmap produit alignée aux OKR de l'entreprise. Pilotage des produits digitaux (optimisation du site e-commerce et des outils internes).</li>
-                  <li><strong>Découverte & Backlog :</strong> Recueil, priorisation et formalisation des besoins métiers (user stories, ateliers, analyse des irritants).</li>
-                  <li><strong>Gestion Agile & Delivery :</strong> Animation de l'équipe projet (rituels agiles, planification des sprints, suivi de la vélocité, coordination des livrables). Interface transverse entre métiers, terrain et développeurs pour garantir l'alignement et la cohérence produit.</li>
-                  <li><strong>Acculturation & Change Management :</strong> Création et structuration des canaux de communication interne pour partager l'avancement IT, acculturer l'entreprise à l'agilité et renforcer la transparence produit. Mise en place d'un programme de formation interne à l'IA, accompagné d'une stratégie de change management pour favoriser l'adoption des nouveaux usages. Contribution à l'amélioration continue des pratiques agiles au sein de la PME.</li>
+                  <li><strong>Stratégie produit et performance :</strong> roadmap alignée aux OKR de l'entreprise, optimisation du site e-commerce et des outils internes</li>
+                  <li><strong>Découverte et backlog :</strong> recueil, priorisation et formalisation des besoins métiers (user stories, ateliers, analyse des irritants)</li>
+                  <li><strong>Gestion agile et delivery :</strong> rituels, sprints, vélocité et livrables, interface entre métiers, terrain et développeurs</li>
+                  <li><strong>Acculturation et change management :</strong> canaux internes, acculturation à l'agilité, programme de formation à l'IA et adoption des usages</li>
                 </ul>
               </div>
             </div>
@@ -245,16 +237,16 @@ function App() {
                   <img src={logoLeroyMerlin} alt="Leroy Merlin" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Responsable communication</h3>
-                    <p className="timeline-company">Leroy Merlin France - Lezennes - CDI</p>
-                    <p className="timeline-date">09/2020 - 08/2025</p>
-                    <span className="timeline-badge">5 ans</span>
+                    <p className="timeline-company">Leroy Merlin France, Lezennes</p>
+                    <p className="timeline-date">10/2021 – 08/2025</p>
+                    <span className="timeline-badge">3 ans et 11 mois</span>
                   </div>
                 </div>
                 <ul className="timeline-details">
-                  <li><strong>Stratégie & Conseil :</strong> Définition et déploiement de la stratégie de communication interne, institutionnelle et lobbying. Conseil auprès des managers et du Comex.</li>
-                  <li><strong>Production & Éditorial :</strong> Élaboration de la stratégie et du plan de communication, avec production éditoriale. Création visuelle multicanale.</li>
-                  <li><strong>Canaux & Animation :</strong> Structuration et animation des canaux internes. Organisation d'événements (jusqu'à 800 personnes en présentiel et/ou digital).</li>
-                  <li><strong>Analyse & Management :</strong> Analyse des enquêtes collaborateurs et écoute terrain. Coordination de l'agenda et management d'un alternant.</li>
+                  <li><strong>Stratégie et conseil :</strong> communication interne, institutionnelle et lobbying, conseil auprès des managers et du Comex</li>
+                  <li><strong>Production et éditorial :</strong> plan de communication, production éditoriale, création visuelle multicanale</li>
+                  <li><strong>Canaux et animation :</strong> animation des canaux internes, événements jusqu'à 800 personnes en présentiel et en digital</li>
+                  <li><strong>Analyse et management :</strong> enquêtes collaborateurs, écoute terrain, management d'un alternant</li>
                 </ul>
               </div>
             </div>
@@ -267,16 +259,16 @@ function App() {
                   <img src={logoLeroyMerlin} alt="Leroy Merlin" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Chargée de communication interne</h3>
-                    <p className="timeline-company">Leroy Merlin France - Lezennes - CDD</p>
-                    <p className="timeline-date">09/2019 - 09/2020</p>
-                    <span className="timeline-badge">1 an et 1 mois</span>
+                    <p className="timeline-company">Leroy Merlin France, Lezennes</p>
+                    <p className="timeline-date">09/2020 – 10/2021</p>
+                    <span className="timeline-badge">1 an et 2 mois</span>
                   </div>
                 </div>
                 <ul className="timeline-details">
-                  <li><strong>Gestion de Projet de Transformation :</strong> Définition et déploiement de la stratégie de communication en appui au change management, dans le cadre d'un projet de transformation d'une direction financière.</li>
-                  <li><strong>Canaux & Événementiel :</strong> Création et pilotage des canaux internes. Organisation d'événements (kick-offs, séminaires, workshops - jusqu'à 200 personnes + formats digitaux).</li>
-                  <li><strong>Production de Contenus :</strong> Production éditoriale & création de supports print / web / vidéo.</li>
-                  <li><strong>Vision & Déploiement :</strong> Prise de parole devant les équipes et accompagnement à l'appropriation de la vision. Gestion du planning de déploiement.</li>
+                  <li><strong>Projet de transformation :</strong> stratégie de communication et change management pour la transformation d'une direction financière</li>
+                  <li><strong>Canaux et événementiel :</strong> pilotage des canaux internes, kick-offs, séminaires et workshops jusqu'à 200 personnes</li>
+                  <li><strong>Production de contenus :</strong> éditorial et supports print, web et vidéo</li>
+                  <li><strong>Vision et déploiement :</strong> prise de parole, appropriation, planning de déploiement</li>
                 </ul>
               </div>
             </div>
@@ -289,16 +281,16 @@ function App() {
                   <img src={logoAdeo} alt="Adeo" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Chargée de communication interne</h3>
-                    <p className="timeline-company">Adeo - Lezennes - CDD</p>
-                    <p className="timeline-date">09/2018 - 09/2020</p>
+                    <p className="timeline-company">Adeo, Lezennes</p>
+                    <p className="timeline-date">09/2018 – 09/2020</p>
                     <span className="timeline-badge">2 ans et 1 mois</span>
                   </div>
                 </div>
                 <ul className="timeline-details">
-                  <li><strong>Stratégie de Transformation :</strong> Définition de stratégies de communication alignées aux objectifs de transformation.</li>
-                  <li><strong>Change Management :</strong> Appui au change management dans le déploiement des projets.</li>
-                  <li><strong>Événementiel Majeur :</strong> Organisation d'événements (kick-offs, séminaires, workshops) pouvant aller jusqu'à 2000 personnes, en présentiel et en formats digitaux.</li>
-                  <li><strong>Production de Contenus :</strong> Rédaction de contenus éditoriaux, y compris en anglais. Création de livrables print / web / vidéo.</li>
+                  <li><strong>Stratégie de transformation :</strong> communication alignée aux objectifs</li>
+                  <li><strong>Change management :</strong> appui au déploiement de l'ERP Oracle</li>
+                  <li><strong>Événementiel majeur :</strong> kick-offs et séminaires jusqu'à 2 000 personnes</li>
+                  <li><strong>Production de contenus :</strong> éditorial en français et en anglais, print, web et vidéo</li>
                 </ul>
               </div>
             </div>
@@ -311,15 +303,15 @@ function App() {
                   <img src={logoEasypanel} alt="EasyPanel" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Chargée de communication 360°</h3>
-                    <p className="timeline-company">EasyPanel - Marcq-en-Barœul - CDD</p>
-                    <p className="timeline-date">09/2017 - 09/2018</p>
+                    <p className="timeline-company">EasyPanel, Marcq-en-Barœul</p>
+                    <p className="timeline-date">09/2017 – 09/2018</p>
                     <span className="timeline-badge">1 an et 1 mois</span>
                   </div>
                 </div>
                 <ul className="timeline-details">
-                  <li><strong>Communication Interne :</strong> Pilotage de la communication interne pour assurer une diffusion cohérente des informations.</li>
-                  <li><strong>Communication Externe :</strong> Développement de la communication externe, incluant les réseaux sociaux et les campagnes e-mailing.</li>
-                  <li><strong>Études Qualitatives :</strong> Appui à la réalisation d'études qualitatives et coordination des panélistes.</li>
+                  <li><strong>Communication interne :</strong> pilotage et diffusion cohérente des informations</li>
+                  <li><strong>Communication externe :</strong> réseaux sociaux et campagnes e-mailing</li>
+                  <li><strong>Études qualitatives :</strong> appui aux études et coordination des panélistes</li>
                 </ul>
               </div>
             </div>
@@ -332,15 +324,15 @@ function App() {
                   <img src={logoIveco} alt="Iveco" className="timeline-logo" />
                   <div className="timeline-info">
                     <h3>Assistante communication et marketing</h3>
-                    <p className="timeline-company">Iveco - Lesquin - CDD</p>
-                    <p className="timeline-date">09/2015 - 09/2017</p>
+                    <p className="timeline-company">Iveco, Lesquin</p>
+                    <p className="timeline-date">09/2015 – 09/2017</p>
                     <span className="timeline-badge">2 ans et 1 mois</span>
                   </div>
                 </div>
                 <ul className="timeline-details">
-                  <li><strong>Communication Interne :</strong> Développement et pilotage de la communication interne.</li>
-                  <li><strong>Contenus & Intranet :</strong> Création de contenus éditoriaux et animation de l'intranet. Réalisation de supports visuels.</li>
-                  <li><strong>Événementiel :</strong> Organisation d'événements clients et coordination d'événements internes.</li>
+                  <li><strong>Communication interne :</strong> développement et pilotage</li>
+                  <li><strong>Contenus et intranet :</strong> éditorial, animation de l'intranet, supports visuels</li>
+                  <li><strong>Événementiel :</strong> événements clients, coordination des événements internes</li>
                 </ul>
               </div>
             </div>
@@ -362,10 +354,10 @@ function App() {
                 <span className="formation-badge">En cours</span>
               </div>
               <h3>Master of Science</h3>
-              <h4>RNCP 7 - Strategic Project Management & Entrepreneurship</h4>
-              <p className="formation-school">Agilité & stratégie produit (Agile, Lean, pilotage de projets, roadmap & budgets), conception produit UX/UI (design, prototypage, delivery), transformation digitale (data, IA/ML, web, growth), business & management (business model, business plan, stratégie, change).</p>
-              <p className="formation-school">Epitech - L'école de l'excellence informatique</p>
-              <p className="formation-date">oct. 2025 - sept. 2027</p>
+              <h4>RNCP 7, Strategic Project Management &amp; Entrepreneurship</h4>
+              <p className="formation-school">Agilité, stratégie produit, UX/UI, transformation digitale, business</p>
+              <p className="formation-school">Epitech Lille</p>
+              <p className="formation-date">09/2025 – 09/2027</p>
             </div>
 
             {/* La Capsule */}
@@ -373,23 +365,21 @@ function App() {
               <div className="formation-card-header">
                 <img src={logoLaCapsule} alt="La Capsule" className="formation-logo" />
               </div>
-              <h3>Cloud & DevOps Engineer</h3>
-              <h4>RNCP 6 - Administrateur Système DevOps</h4>
-              <p className="formation-school">Terminal & scripting, réseaux & administration, programmation, Mise en production, Infrastructure, Sécurité, Python, PostgreSQL, Git/GitLab, SonarQube, Docker, Kubernetes, AWS, Grafana, Prometheus, Ansible..</p>
+              <h3>Cloud &amp; DevOps Engineer</h3>
+              <h4>400 heures</h4>
               <p className="formation-school">La Capsule</p>
-              <p className="formation-date">mars 2025 - juin 2025</p>
+              <p className="formation-date">2025</p>
             </div>
 
             {/* EFFICOM Master */}
             <div className="formation-card">
               <div className="formation-card-header">
-                <img src={logoEfficom} alt="EFFICOM" className="formation-logo" />
+                <img src={logoEfficom} alt="Efficom" className="formation-logo" />
               </div>
-              <h3>Master</h3>
-              <h4>RNCP 7 - Management Marketing Communication en alternance</h4>
-              <p className="formation-school">Stratégie de marque, communication marketing, data marketing, stratégie digitale, management de projet, innovation, outils professionnels (communication, créativité, personal branding).</p>
-              <p className="formation-school">EFFICOM</p>
-              <p className="formation-date">2018 - 2020</p>
+              <h3>Master Marketing et communication</h3>
+              <h4>RNCP niveau 7</h4>
+              <p className="formation-school">Efficom Lille</p>
+              <p className="formation-date">2018 – 2020</p>
             </div>
 
             {/* EFFICOM Bachelor */}
@@ -398,7 +388,7 @@ function App() {
                 <img src={logoEfficom} alt="EFFICOM" className="formation-logo" />
               </div>
               <h3>Bachelor</h3>
-              <h4>RNCP 6 - Communication Marketing en alternance</h4>
+              <h4>RNCP 6 - Communication Marketing</h4>
               <p className="formation-school">Analyse de marché & audit marketing, stratégie de marque & plan de communication, marketing digital (UX/UI, CMS, social media, trafic, e-mailing), droit & gestion commerciale, gestion de projet (Agile, budget, risques), outils professionnels (créativité, présentation, storytelling), anglais professionnel.</p>
               <p className="formation-school">EFFICOM</p>
               <p className="formation-date">2017 - 2018</p>
@@ -410,8 +400,8 @@ function App() {
                 <img src={logoEfficom} alt="EFFICOM" className="formation-logo" />
               </div>
               <h3>BTS</h3>
-              <h4>Négociation relation client en alternance</h4>
-              <p className="formation-school">ATechniques de prospection, vente et négociation, gestion du point de vente, marketing fondamental et événementiel, communication digitale et de marque, animation de communautés, culture e-commerce, gestion de projet (méthodo, budget, clients/fournisseurs), prise de parole, communication interpersonnelle, anglais professionnel.</p>
+              <h4>Négociation relation client</h4>
+              <p className="formation-school">Techniques de prospection, vente et négociation, gestion du point de vente, marketing fondamental et événementiel, communication digitale et de marque, animation de communautés, culture e-commerce, gestion de projet (méthodo, budget, clients/fournisseurs), prise de parole, communication interpersonnelle, anglais professionnel.</p>
               <p className="formation-school">EFFICOM</p>
               <p className="formation-date">2015 - 2017</p>
             </div>
@@ -421,95 +411,95 @@ function App() {
           <div className="certifications">
             <h3 className="certifications-title">Certifications</h3>
             <div className="certifications-grid">
-              <div className="certification-item">
+              <div className="certification-item featured">
                 <span className="certification-icon">🎓</span>
                 <div>
                   <h4>Professional Scrum Product Owner I (PSPO I)</h4>
-                  <p>Scrum.org • Juin 2025</p>
+                  <p>Scrum.org • 06/2025 • certificat n° 1228873</p>
                 </div>
               </div>
               <div className="certification-item">
                 <span className="certification-icon">🌍</span>
                 <div>
                   <h4>Anglais professionnel</h4>
-                  <p>Loquendi • Juin 2025</p>
-                </div>
-              </div>
-              <div className="certification-item">
-                <span className="certification-icon">🤖</span>
-                <div>
-                  <h4>L'intelligence artificielle au service des métiers</h4>
-                  <p>Cegos France • Déc. 2024</p>
-                </div>
-              </div>
-              <div className="certification-item">
-                <span className="certification-icon">💬</span>
-                <div>
-                  <h4>Questionner pour mieux impacter</h4>
-                  <p>Les coachs au pull jaune • Nov. 2024</p>
-                </div>
-              </div>
-              <div className="certification-item">
-                <span className="certification-icon">🧠</span>
-                <div>
-                  <h4>Développer son intelligence émotionnelle</h4>
-                  <p>Symbos • Juin 2024</p>
-                </div>
-              </div>
-              <div className="certification-item">
-                <span className="certification-icon">👥</span>
-                <div>
-                  <h4>Animer en situation non hiérarchique</h4>
-                  <p>Némemjumé • Juin 2023</p>
-                </div>
-              </div>
-              <div className="certification-item">
-                <span className="certification-icon">🌐</span>
-                <div>
-                  <h4>Créer et animer un réseau de communicants</h4>
-                  <p>AFCI • Mai 2023</p>
-                </div>
-              </div>
-              <div className="certification-item">
-                <span className="certification-icon">🎯</span>
-                <div>
-                  <h4>Mener les entretiens de campagne</h4>
-                  <p>Amplitude • Fév. 2023</p>
-                </div>
-              </div>
-              <div className="certification-item">
-                <span className="certification-icon">✍️</span>
-                <div>
-                  <h4>Formation écriture journalistique</h4>
-                  <p>SKOLAE Formation • Sept. 2022</p>
-                </div>
-              </div>
-              <div className="certification-item">
-                <span className="certification-icon">🎨</span>
-                <div>
-                  <h4>Facilitation Graphique - Fondamentaux</h4>
-                  <p>L'e-maginarium • Juin 2022</p>
-                </div>
-              </div>
-              <div className="certification-item">
-                <span className="certification-icon">💪</span>
-                <div>
-                  <h4>S'affirmer dans sa communication</h4>
-                  <p>PROconseils • Mai 2022</p>
-                </div>
-              </div>
-              <div className="certification-item">
-                <span className="certification-icon">🏥</span>
-                <div>
-                  <h4>Sauveteur secouriste du travail</h4>
-                  <p>INRS France • Mars 2023</p>
+                  <p>Loquendi • 06/2025</p>
                 </div>
               </div>
               <div className="certification-item">
                 <span className="certification-icon">🤝</span>
                 <div>
                   <h4>La communication inclusive</h4>
-                  <p>AlterNego • Janv. 2025</p>
+                  <p>AlterNego • 01/2025</p>
+                </div>
+              </div>
+              <div className="certification-item">
+                <span className="certification-icon">🤖</span>
+                <div>
+                  <h4>L'intelligence artificielle au service des métiers de la communication</h4>
+                  <p>Cegos • 12/2024</p>
+                </div>
+              </div>
+              <div className="certification-item">
+                <span className="certification-icon">💬</span>
+                <div>
+                  <h4>Questionner pour mieux impacter</h4>
+                  <p>Les coachs au pull jaune • 11/2024</p>
+                </div>
+              </div>
+              <div className="certification-item">
+                <span className="certification-icon">🧠</span>
+                <div>
+                  <h4>Développer son intelligence émotionnelle</h4>
+                  <p>Symbos • 06/2024</p>
+                </div>
+              </div>
+              <div className="certification-item">
+                <span className="certification-icon">👥</span>
+                <div>
+                  <h4>Animer en situation non hiérarchique</h4>
+                  <p>Némemjumé • 06/2023</p>
+                </div>
+              </div>
+              <div className="certification-item">
+                <span className="certification-icon">🌐</span>
+                <div>
+                  <h4>Créer et animer un réseau de communicants</h4>
+                  <p>Afci • 05/2023</p>
+                </div>
+              </div>
+              <div className="certification-item">
+                <span className="certification-icon">🏥</span>
+                <div>
+                  <h4>Sauveteur secouriste du travail</h4>
+                  <p>INRS • 03/2023</p>
+                </div>
+              </div>
+              <div className="certification-item">
+                <span className="certification-icon">🎯</span>
+                <div>
+                  <h4>Mener les entretiens de développement</h4>
+                  <p>Amplitude • 02/2023</p>
+                </div>
+              </div>
+              <div className="certification-item">
+                <span className="certification-icon">✍️</span>
+                <div>
+                  <h4>Écriture journalistique</h4>
+                  <p>SKOLAE Formation • 09/2022</p>
+                </div>
+              </div>
+              <div className="certification-item">
+                <span className="certification-icon">🎨</span>
+                <div>
+                  <h4>Facilitation graphique</h4>
+                  <p>L'e-maginarium • 06/2022</p>
+                </div>
+              </div>
+              <div className="certification-item">
+                <span className="certification-icon">💪</span>
+                <div>
+                  <h4>S'affirmer dans sa communication</h4>
+                  <p>PROconseils • 05/2022</p>
                 </div>
               </div>
             </div>
@@ -559,24 +549,19 @@ function App() {
                 </svg>
                 Hard Skills
               </h3>
-              <div className="skills-tags">
-                <span class="skill-tag">Gestion de projet & méthodes agiles (Scrum, Kanban)</span>
-<span class="skill-tag">Discovery produit (entretiens utilisateurs, problématisation)</span>
-<span class="skill-tag">Priorisation & analyse fonctionnelle (user stories, ateliers, refinement)</span>
-<span class="skill-tag">Pilotage produit (roadmap, OKR, KPI, vision produit)</span>
-<span class="skill-tag">Design thinking & ateliers de co-conception</span>
-<span class="skill-tag">Cartographie utilisateur (user journey..)</span>
-<span class="skill-tag">Stratégie de communication interne / externe</span>
-<span class="skill-tag">Prise de parole & aisance orale</span>
-<span class="skill-tag">Change management & acculturation digitale</span>
-<span class="skill-tag">Créativité & innovation</span>
-<span class="skill-tag">Analyse & synthèse</span>
-<span class="skill-tag">IA appliquée aux métiers</span>
-<span class="skill-tag">Terminal, scripting, code (Bash, HTML, CSS, Python)</span>
-<span class="skill-tag">Notions techniques (API, bases de données, environnements)</span>
-<span class="skill-tag">Testing</span>
-
-            
+              <div className="tools-categories">
+                <div className="tool-category">
+                  <span className="tool-category-label">Pilotage SI et produit</span>
+                  <span className="tool-category-items">gestion de projet, recueil et cadrage des besoins, analyse fonctionnelle, analyse de données, user stories, priorisation, backlog, roadmap, OKR, KPI</span>
+                </div>
+                <div className="tool-category">
+                  <span className="tool-category-label">Delivery</span>
+                  <span className="tool-category-items">planning de release, recette, mise en production, Scrum, Kanban</span>
+                </div>
+                <div className="tool-category">
+                  <span className="tool-category-label">Transformation</span>
+                  <span className="tool-category-items">conduite du changement, stratégie de communication, animation d'ateliers, formation des utilisateurs, acculturation à l'IA</span>
+                </div>
               </div>
             </div>
 
@@ -592,32 +577,28 @@ function App() {
               </h3>
               <div className="tools-categories">
                 <div className="tool-category">
-                  <span className="tool-category-label">Productivité</span>
-                  <span className="tool-category-items">Office 365, Google Workspace</span>
-                </div>
-                <div className="tool-category">
-                  <span className="tool-category-label">Gestion & agility</span>
+                  <span className="tool-category-label">Gestion de projet</span>
                   <span className="tool-category-items">Jira, Asana, Trello, Notion, Miro</span>
                 </div>
                 <div className="tool-category">
-                  <span className="tool-category-label">Versioning</span>
-                  <span className="tool-category-items">Git, GitLab, GitHub</span>
+                  <span className="tool-category-label">Bureautique</span>
+                  <span className="tool-category-items">Microsoft 365 (Excel, PowerPoint, Word), SharePoint, Google Workspace</span>
                 </div>
                 <div className="tool-category">
-                  <span className="tool-category-label">IA / Assistants</span>
-                  <span className="tool-category-items">ChatGPT, Claude, Gemini</span>
+                  <span className="tool-category-label">Analyse de données</span>
+                  <span className="tool-category-items">Python, Google Colab, Power BI, Looker Studio, Google Analytics</span>
                 </div>
                 <div className="tool-category">
-                  <span className="tool-category-label">Création</span>
-                  <span className="tool-category-items">Adobe, Canva, Affinity, Figma</span>
+                  <span className="tool-category-label">Création et web</span>
+                  <span className="tool-category-items">suite Adobe, Canva, Figma, WordPress, HTML</span>
                 </div>
                 <div className="tool-category">
-                  <span className="tool-category-label">Web</span>
-                  <span className="tool-category-items">Wordpress, Gsuite, HTML, CSS</span>
+                  <span className="tool-category-label">IA</span>
+                  <span className="tool-category-items">Claude, ChatGPT, Gemini, Mistral, n8n, Antigravity</span>
                 </div>
                 <div className="tool-category">
-                  <span className="tool-category-label">Communication</span>
-                  <span className="tool-category-items">outils emailing, réseaux sociaux</span>
+                  <span className="tool-category-label">SI et tech</span>
+                  <span className="tool-category-items">Odoo, GitLab, GitHub</span>
                 </div>
               </div>
             </div>
@@ -638,7 +619,7 @@ function App() {
               <div className="language-card">
                 <span className="language-flag">🇬🇧</span>
                 <h4>Anglais</h4>
-                <p>Opérationnel - B2</p>
+                <p>Opérationnel</p>
                 <div className="language-bar">
                   <div className="language-progress" style={{ width: '70%' }}></div>
                 </div>
@@ -646,11 +627,25 @@ function App() {
               <div className="language-card">
                 <span className="language-flag">🇪🇸</span>
                 <h4>Espagnol</h4>
-                <p>Débutant - A2</p>
+                <p>Débutant</p>
                 <div className="language-bar">
                   <div className="language-progress" style={{ width: '25%' }}></div>
                 </div>
               </div>
+            </div>
+          </div>
+
+          {/* Centres d'intérêt */}
+          <div className="languages interests">
+            <h3 className="languages-title interests-title">Centres d'intérêt</h3>
+            <div className="skills-tags">
+              <span className="skill-tag">tir sportif</span>
+              <span className="skill-tag">RPM</span>
+              <span className="skill-tag">yoga</span>
+              <span className="skill-tag">voyages</span>
+              <span className="skill-tag">histoire</span>
+              <span className="skill-tag">cuisine</span>
+              <span className="skill-tag">romans policiers</span>
             </div>
           </div>
         </div>
@@ -677,14 +672,12 @@ function App() {
               <div className="projet-header">
                 <img src={logoPresidence} alt="Présidence de la République" className="projet-logo" />
                 <div>
-                  <h3>Partenariat Présidence de la République</h3>
-                  <p className="projet-tagline">Plateforme d'optimisation des campagnes vaccinales, développée avec le Palais de l'Alma, à destination de l'État et des pharmaciens.</p>
+                  <h3>2e de France sur 850 au concours</h3>
+                  <p className="projet-tagline">Plateforme de prédiction des besoins vaccinaux, dossier réalisé pour la Présidence de la République</p>
                 </div>
               </div>
 
               <div className="projet-stats">
-                <span>🏆 <strong>2ème place</strong> du podium</span>
-                <span>🎯 <strong>Top 10</strong> sur 850 élèves</span>
                 <span>⚡ <strong>4 à 6 semaines</strong> de réactivité gagnées</span>
               </div>
 
@@ -715,15 +708,9 @@ function App() {
           <div className="benevolat-card">
             <img src={logoEllesBougent} alt="Elles bougent" className="benevolat-logo" />
             <div className="benevolat-body">
-              <h3>Elles bougent</h3>
+              <h3>Marraine, association Elles bougent</h3>
               <p className="benevolat-mission">
-                Je m'engage auprès d'<strong>Elles bougent</strong> pour faire découvrir aux jeunes filles les métiers de la tech et de l'ingénierie, et casser les stéréotypes qui les en éloignent.
-              </p>
-              <p>
-                En France, les femmes ne représentent que <strong>24% des ingénieurs</strong>. Face à ce constat, Elles bougent agit pour déconstruire les stéréotypes de genre dès le plus jeune âge et promouvoir les métiers scientifiques et techniques auprès des filles.
-              </p>
-              <p>
-                Grâce à un réseau unique de marraines, de partenaires et d'établissements scolaires, l'association sensibilise et inspire les filles à oser ces carrières d'avenir.
+                Depuis 2026. Témoignages auprès de collégiennes pour promouvoir les métiers techniques et scientifiques
               </p>
               <div className="projet-tags">
                 <span>Mixité</span>
