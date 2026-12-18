@@ -98,6 +98,7 @@ function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [activeSection, setActiveSection] = useState('about')
   const [isVisible, setIsVisible] = useState({})
+  const [animationsPretes, setAnimationsPretes] = useState(false)
   const [emailCopie, setEmailCopie] = useState(false)
 
   // Scroll animation observer
@@ -109,6 +110,8 @@ function App() {
             setIsVisible((prev) => ({ ...prev, [entry.target.id]: true }))
           }
         })
+        // Les sections hors écran ne sont masquées qu'une fois l'animation prête à les révéler
+        setAnimationsPretes(true)
       },
       { threshold: 0.1 }
     )
@@ -161,7 +164,7 @@ function App() {
   }
 
   return (
-    <div className="app">
+    <div className={`app ${animationsPretes ? 'animations-pretes' : ''}`}>
       {/* Navigation */}
       <nav className="navbar">
         <div className="nav-container">

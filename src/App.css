@@ -236,14 +236,26 @@ body {
 section {
   padding: var(--spacing-2xl) var(--spacing-lg);
   scroll-margin-top: 94px; /* hauteur du menu fixe (70px) + 24px */
-  opacity: 0;
-  transform: translateY(30px);
+  transform: translateY(0);
   transition: all 0.6s ease-out;
 }
 
-section.visible {
-  opacity: 1;
-  transform: translateY(0);
+/* Sans JavaScript, tout reste visible : seul .animations-pretes masque les sections */
+.animations-pretes section:not(.visible) {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+/* Apparition de la première section au chargement */
+.about-hero {
+  animation: apparition 0.6s ease-out;
+}
+
+@keyframes apparition {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
 }
 
 .section-container {
