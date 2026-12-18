@@ -235,6 +235,7 @@ body {
 ======================================== */
 section {
   padding: var(--spacing-2xl) var(--spacing-lg);
+  scroll-margin-top: 94px; /* hauteur du menu fixe (70px) + 24px */
   opacity: 0;
   transform: translateY(30px);
   transition: all 0.6s ease-out;

@@ -139,7 +139,7 @@ function App() {
               <div className="hero-current">
                 <img src={logoEpitech} alt="Epitech" className="hero-school-logo" />
                 <div className="hero-current-text">
-                  <span className="hero-current-label">Master 2 en cours</span>
+                  <span className="hero-current-label">MBA en cours</span>
                   <span className="hero-current-title">Strategic Project Management & Entrepreneurship</span>
                   <span className="hero-current-school">Epitech Lille • 09/2025 - En cours</span>
                 </div>
@@ -354,8 +354,8 @@ function App() {
                 <span className="formation-badge">En cours</span>
               </div>
               <h3>Master of Science</h3>
-              <h4>RNCP 7, Strategic Project Management &amp; Entrepreneurship</h4>
-              <p className="formation-school">Agilité, stratégie produit, UX/UI, transformation digitale, business</p>
+              <h4>MBA Strategic Project Management &amp; Entrepreneurship, RNCP niveau 7</h4>
+              <p className="formation-school">Pilotage stratégique de projets, management et conduite du changement, product management et product delivery, business model et projet entrepreneurial, data science, business intelligence, IA et machine learning, automatisation, conception UX/UI, finance pour manager, droit des affaires et négociation.</p>
               <p className="formation-school">Epitech Lille</p>
               <p className="formation-date">09/2025 – 09/2027</p>
             </div>
@@ -366,9 +366,10 @@ function App() {
                 <img src={logoLaCapsule} alt="La Capsule" className="formation-logo" />
               </div>
               <h3>Cloud &amp; DevOps Engineer</h3>
-              <h4>400 heures</h4>
+              <h4>400 heures, formation intensive</h4>
+              <p className="formation-school">Automatisation du déploiement d'infrastructures dans le cloud, administration système et réseau, scripts, pipelines de mise en production (CI/CD), conteneurs, gestion de versions, bases de données, bases de la programmation, sécurité, supervision des services, projets en équipe.</p>
               <p className="formation-school">La Capsule</p>
-              <p className="formation-date">2025</p>
+              <p className="formation-date">03/2025 – 06/2025</p>
             </div>
 
             {/* EFFICOM Master */}
@@ -378,6 +379,7 @@ function App() {
               </div>
               <h3>Master Marketing et communication</h3>
               <h4>RNCP niveau 7</h4>
+              <p className="formation-school">Management stratégique et audit, stratégie de marque et communication marketing, marque employeur, stratégie multicanale, data marketing, web analytics et CRM, stratégie digitale (SEO, SEA, social media, e-commerce), management de projet agile et d'équipes projet, business plan, management de la performance.</p>
               <p className="formation-school">Efficom Lille</p>
               <p className="formation-date">2018 – 2020</p>
             </div>
