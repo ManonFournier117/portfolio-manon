@@ -967,19 +967,6 @@ section.visible {
   content: '🌍';
 }
 
-/* Centres d'intérêt (réutilise le bloc Langues) */
-.interests {
-  margin-top: var(--spacing-xl);
-}
-
-.languages-title.interests-title::before {
-  content: '✨';
-}
-
-.interests .skill-tag {
-  background: var(--color-white);
-}
-
 .languages-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1221,6 +1208,132 @@ section.visible {
 
   .benevolat-logo {
     max-width: 280px;
+  }
+}
+
+/* ========================================
+   RECOMMANDATIONS SECTION
+======================================== */
+.recommandations {
+  background: var(--color-beige);
+}
+
+/* Empêche la largeur cumulée des cartes d'élargir la page */
+.reco-carrousel {
+  width: 0;
+  min-width: 100%;
+}
+
+.reco-piste {
+  --reco-visibles: 3;
+  --reco-apercu: 0px; /* bout de la carte suivante (mobile) */
+  position: relative;
+  display: flex;
+  gap: var(--spacing-lg);
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding: 4px 0; /* évite de couper l'ombre des cartes */
+  border-radius: var(--radius-lg);
+}
+
+.reco-piste::-webkit-scrollbar {
+  display: none;
+}
+
+.reco-piste:focus-visible,
+.reco-fleche:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+.reco-carte {
+  flex: 0 0 calc((100% - var(--reco-apercu) - (var(--reco-visibles) - 1) * var(--spacing-lg)) / var(--reco-visibles));
+  min-width: 0;
+  scroll-snap-align: start;
+  background: var(--color-white);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.reco-initiale {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  margin-bottom: var(--spacing-sm);
+  border-radius: var(--radius-full);
+  background: var(--color-accent);
+  color: var(--color-primary);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.reco-carte h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: 0.25rem;
+}
+
+.reco-role {
+  font-size: 0.85rem;
+  color: var(--color-gray-500);
+  margin-bottom: var(--spacing-sm);
+}
+
+.reco-carte blockquote {
+  color: var(--color-gray-700);
+}
+
+.reco-fleches {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+}
+
+.reco-fleche {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-white);
+  cursor: pointer;
+  transition: opacity var(--transition-fast);
+}
+
+.reco-fleche[aria-disabled="true"] {
+  opacity: 0.25;
+  cursor: default;
+}
+
+@media (max-width: 1024px) {
+  .reco-piste {
+    --reco-visibles: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .reco-piste {
+    --reco-visibles: 1;
+    --reco-apercu: 2.75rem;
+    gap: var(--spacing-sm);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .recommandations,
+  .reco-fleche {
+    transition: none;
   }
 }
 
@@ -1528,5 +1641,34 @@ section.visible {
 
   .users-grid {
     flex-direction: column;
+  }
+}
+
+/* ========================================
+   LARGEUR DU CONTENU (ORDINATEUR)
+   Menu, sections et pied de page partagent la même largeur.
+======================================== */
+@media (min-width: 1024px) {
+  :root {
+    --largeur-contenu: 1264px; /* 1200px de contenu + 2 marges de 32px */
+  }
+
+  /* Garde les fonds sur toute la largeur de l'écran */
+  #root {
+    width: 100%;
+  }
+
+  section,
+  .footer {
+    padding-inline: 0;
+  }
+
+  .nav-container,
+  .section-container,
+  .contact .section-container,
+  .footer-container {
+    max-width: var(--largeur-contenu);
+    margin-inline: auto;
+    padding-inline: var(--spacing-lg);
   }
 }
