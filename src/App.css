@@ -1745,6 +1745,10 @@ section {
 }
 
 @media (max-width: 480px) {
+  .nav-logo-subtitle {
+    display: none;
+  }
+
   section {
     padding: var(--spacing-xl) var(--spacing-sm);
   }

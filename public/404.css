@@ -7,6 +7,8 @@
 body {
   min-height: 100vh;
   display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 2rem;
   place-items: center;
   padding: 2rem;
   background: linear-gradient(135deg, #1c1c1e 0%, #111113 100%);
@@ -30,7 +32,7 @@ h1 {
   line-height: 1.2;
 }
 
-a {
+main a {
   display: inline-block;
   margin-top: 2rem;
   padding: 0.875rem 1.75rem;
@@ -41,8 +43,17 @@ a {
   text-decoration: none;
 }
 
-a:hover {
+main a:hover {
   background: #e6d5c3;
+}
+
+footer {
+  color: #d4d4d4;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: inherit;
 }
 
 a:focus-visible {

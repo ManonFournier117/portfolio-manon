@@ -10,6 +10,13 @@ let choix = null
 
 function lireChoix() {
   try {
+    // Lien « Gérer les cookies » des pages Mentions légales et 404
+    if (window.location.hash === '#gerer-cookies') {
+      window.history.replaceState(null, '', '/')
+      localStorage.removeItem(CLE)
+      return 'aucun'
+    }
+
     const { valeur, date } = JSON.parse(localStorage.getItem(CLE))
     if (['accepte', 'refuse'].includes(valeur) && Date.now() - date < DUREE_CHOIX) return valeur
   } catch {
