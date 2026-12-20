@@ -235,20 +235,42 @@ body {
 ======================================== */
 section {
   padding: var(--spacing-2xl) var(--spacing-lg);
-  scroll-margin-top: 94px; /* hauteur du menu fixe (70px) + 24px */
+  scroll-margin-top: 70px; /* hauteur du menu fixe */
   transform: translateY(0);
   transition: all 0.6s ease-out;
 }
 
-/* Sans JavaScript, tout reste visible : seul .animations-pretes masque les sections */
-.animations-pretes section:not(.visible) {
+/* Ajoutée par JavaScript : sans lui, tout reste visible */
+section.masquee {
   opacity: 0;
   transform: translateY(30px);
 }
 
-/* Apparition de la première section au chargement */
-.about-hero {
+/* Première section de chaque page : place pour le menu fixe et apparition au chargement */
+main > section:first-child {
+  padding-top: 120px;
   animation: apparition 0.6s ease-out;
+}
+
+/* Le pied de page reste en bas de l'écran sur les pages courtes */
+#root {
+  width: 100%;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+main > section:last-child {
+  flex: 1;
 }
 
 @keyframes apparition {
@@ -278,6 +300,7 @@ section {
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 700;
   color: var(--color-gray-900);
+  line-height: 1.6;
   margin-bottom: var(--spacing-xl);
 }
 
@@ -285,7 +308,6 @@ section {
    ABOUT HERO SECTION (Nouvelle section principale)
 ======================================== */
 .about-hero {
-  padding-top: 120px;
   padding-bottom: var(--spacing-2xl);
   background: linear-gradient(135deg, var(--color-cream) 0%, var(--color-beige) 100%);
   position: relative;
@@ -659,7 +681,7 @@ section {
   border-radius: var(--radius-md);
 }
 
-.timeline-info h3 {
+.timeline-info h2 {
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--color-gray-900);
@@ -886,7 +908,7 @@ section {
   margin-bottom: var(--spacing-xl);
 }
 
-.competences-category h3 {
+.competences-category h2 {
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -896,7 +918,7 @@ section {
   margin-bottom: var(--spacing-md);
 }
 
-.competences-category h3 svg {
+.competences-category h2 svg {
   color: var(--color-primary);
 }
 
@@ -982,7 +1004,7 @@ section {
   margin-bottom: var(--spacing-sm);
 }
 
-.language-card h4 {
+.language-card h3 {
   font-size: 1.1rem;
   font-weight: 600;
   color: var(--color-gray-900);
@@ -1118,7 +1140,7 @@ section {
   border-radius: var(--radius-md);
 }
 
-.projet-header h3 {
+.projet-header h2 {
   font-size: 1.1rem;
   font-weight: 600;
   color: var(--color-gray-900);
@@ -1457,7 +1479,7 @@ section {
   transform: scale(1.1);
 }
 
-.contact-card h3 {
+.contact-card h2 {
   font-size: 1.1rem;
   font-weight: 600;
   margin-bottom: 0.5rem;
@@ -1675,7 +1697,7 @@ section {
     display: block;
   }
 
-  .about-hero {
+  main > section:first-child {
     padding-top: 100px;
   }
 
@@ -1777,11 +1799,6 @@ section {
 @media (min-width: 1024px) {
   :root {
     --largeur-contenu: 1264px; /* 1200px de contenu + 2 marges de 32px */
-  }
-
-  /* Garde les fonds sur toute la largeur de l'écran */
-  #root {
-    width: 100%;
   }
 
   section,
