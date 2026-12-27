@@ -1,36 +1,27 @@
 import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
-import './index.css'
+import './style.css'
 import App from './App.jsx'
 
-// Anciens liens du site en une seule page (manonfournier.com/#formation, etc.)
+// Anciens liens du site (manonfournier.com/#formation, etc.)
 const anciennesSections = {
-  '#experiences': '/parcours',
-  '#formation': '/parcours#formation',
-  '#competences': '/competences',
-  '#projet': '/projets',
-  '#benevolat': '/projets#benevolat',
-  '#contact': '/contact',
+  '#experiences': '#parcours',
+  '#formation': '#diplomes',
 }
+const nouvelleSection = anciennesSections[window.location.hash]
+if (nouvelleSection) window.history.replaceState(null, '', nouvelleSection)
 
-const chemin = window.location.pathname.replace(/\/$/, '') || '/'
-const nouvelleAdresse = chemin === '/' && anciennesSections[window.location.hash]
+const root = document.getElementById('root')
+const app = (
+  <StrictMode>
+    <App />
+  </StrictMode>
+)
 
-if (nouvelleAdresse) {
-  window.location.replace(nouvelleAdresse)
+// En production, le HTML est déjà pré-rendu (scripts/prerender.js).
+// En développement, #root est vide.
+if (root.firstElementChild) {
+  hydrateRoot(root, app)
 } else {
-  const root = document.getElementById('root')
-  const app = (
-    <StrictMode>
-      <App chemin={chemin} />
-    </StrictMode>
-  )
-
-  // En production, le HTML est déjà pré-rendu (scripts/prerender.js).
-  // En développement, #root est vide.
-  if (root.firstElementChild) {
-    hydrateRoot(root, app)
-  } else {
-    createRoot(root).render(app)
-  }
+  createRoot(root).render(app)
 }

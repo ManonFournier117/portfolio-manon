@@ -5,10 +5,10 @@ import App from './App.jsx'
 export { pages } from './plan-du-site'
 
 // Utilisé uniquement au moment du build par scripts/prerender.js
-export function render(chemin) {
+export function render() {
   return renderToString(
     <StrictMode>
-      <App chemin={chemin} />
+      <App />
     </StrictMode>,
   )
 }

@@ -1,5 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/parcours", "destination": "/#parcours", "permanent": true },
+    { "source": "/competences", "destination": "/#competences", "permanent": true },
+    { "source": "/projets", "destination": "/#projet", "permanent": true },
+    { "source": "/contact", "destination": "/#contact", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",
